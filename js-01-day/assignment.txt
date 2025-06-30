@@ -1,0 +1,1 @@
+Check existing inbuilt data types and try each one of them example
