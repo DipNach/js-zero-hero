@@ -1,1 +1,8 @@
 Check existing inbuilt data types and try each one of them example
+Day 1
+Introduction - Done
+Pre-req + installation - node js -> gives us js environment on machine
+Browser console - Done
+Data Types 
+Variable declarations + (types) with ES6
+Write JS inline and external js file - Done External
